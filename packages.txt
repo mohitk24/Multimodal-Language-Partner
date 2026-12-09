@@ -1,0 +1,9 @@
+ffmpeg
+tesseract-ocr
+tesseract-ocr-eng
+tesseract-ocr-spa
+tesseract-ocr-deu
+tesseract-ocr-rus
+tesseract-ocr-jpn
+tesseract-ocr-chi-sim
+tesseract-ocr-kor

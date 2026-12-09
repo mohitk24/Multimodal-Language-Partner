@@ -1,0 +1,18 @@
+services:
+  language-partner:
+    build: .
+    image: language-partner:latest
+    container_name: language-partner
+    ports:
+      - "7860:7860"
+    environment:
+      - WHISPER_DEVICE=cpu
+      - TRANSLATOR=qwen
+      - PRELOAD=1
+      # - HF_TOKEN=your_token    # optional: faster first model download
+    volumes:
+      - app-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  app-data:
